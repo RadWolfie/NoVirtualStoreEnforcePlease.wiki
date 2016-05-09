@@ -1,6 +1,6 @@
 # How-to:
 
-### How to disable virtualization enforcement with NoVirutalStoreEnforcePleasse:
+### How to disable virtualization enforcement with NoVirutalStoreEnforcePlease:
 1. Download NoVirtualStoreEnforcePlease application from latest release tab or compile source code yourself.
 2. Open NoVirtualStoreEnforcePlease, and then drag any executable file into its window.
 3. It will process to add manifest file into dragged executable file. That's it!
